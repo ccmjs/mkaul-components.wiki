@@ -1,1 +1,1 @@
-Welcome to the mkaul-components wiki!
+[Demos](https://github.com/ccmjs/mkaul-components/wiki/Demos)
