@@ -1,0 +1,3 @@
+
+* [Kaul, M.; Kless, A.; Bonne, T.; Rieke, A.: Game Changer for Online Learning Driven by Advances in Web Technology; in: Proc. E-Learning 2017, Multi Conference on Computer Science and Information systems (MCCSIS), Lisboa, Portugal, 20 – 22 July, 2017.](http://was.hs-koblenz.de/downloads/forschung/GameChanger.pdf)
+* Kaul, M.: Student Activation in iOER Maker Spaces; in Michael E. Auer, Thrasyvoulos Tsiatsos (Eds.): The Challenges of the Digital Transformation in Education - Proceedings of the 21st International Conference on Interactive Collaborative Learning (ICL2018) - Volume 2 in Springer Series: Advances in Intelligent Systems and Computing, Springer-Verlag, 2018.
